@@ -7,7 +7,12 @@ test("login",async({page})=>{
     await page.locator("#password").fill("secret_sauce")
     await page.locator("#login-button").click()
     //comments
+
     //Team member 2
- })
+
+
+    //adding comments
+     })
+
 
  
